@@ -4,11 +4,11 @@ from game_data import data
 import random
 
 print(logo)
+s_compare = random.choice(data)
 score_counter = 0
 should_continue = True
 while should_continue:
-    f_compare = random.choice(data)
-    s_compare = random.choice(data)
+    f_compare = s_compare
     while f_compare == s_compare:
         s_compare = random.choice(data)
     print(f"Compare A: {f_compare['name']}, a {f_compare['description']}, "
